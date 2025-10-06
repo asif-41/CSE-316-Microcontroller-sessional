@@ -1,0 +1,40 @@
+# Compiled files
+*.hex
+*.elf
+*.o
+*.obj
+*.map
+*.lss
+
+# IDE files
+.vscode/
+.vs/
+.idea/
+*.atsln
+*.atsuo
+
+# Simulation files
+*.dsn
+*.pdsprj.DESKTOP*
+
+# Build directories
+build/
+bin/
+Debug/
+Release/
+
+# Arduino specific
+*.bin
+*.eep
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
